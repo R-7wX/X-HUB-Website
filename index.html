@@ -3,260 +3,334 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>X-HUB — Anime Pixel Legend Script Hub</title>
-  <meta name="description" content="X-HUB for Anime Pixel Legend: custom farm priority queue, auto progress from Normal to Abyss, raid boss guard, auto awaken, instant crest roll, and HWID key system." />
+  <title>X-HUB — Anime Pixel Legend</title>
+  <meta name="description" content="X-HUB script hub for Anime Pixel Legend on Roblox. Custom farm priority queue, Auto Progress to Abyss, Raid Boss guard, Auto Awaken, and instant key portal." />
+  <link rel="icon" type="image/png" href="/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header class="nav">
+  <header class="header">
+    <div class="container header-inner">
       <a class="brand" href="/">
-        <span class="emblem" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-            <rect x="2" y="9.5" width="20" height="5" rx="2" transform="rotate(-45 12 12)" fill="#38bdf8" />
-            <rect x="2" y="9.5" width="20" height="5" rx="2" transform="rotate(45 12 12)" fill="#f8fafc" />
-          </svg>
-        </span>
-        <span>
-          <span class="brand-name">X-HUB</span>
-          <span class="brand-game">Anime Pixel Legend</span>
-        </span>
+        <img src="/logo.png" alt="X-HUB Logo" />
+        <span class="brand-name">X-HUB</span>
+        <span class="brand-ver">v3.4.4</span>
       </a>
 
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#features">Features</a>
-        <a href="#access">Keys</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#preview">UI Preview</a>
+        <a href="#keys">Keys</a>
+        <a href="#changelog">Changelog</a>
         <a href="https://discord.gg/eARPSrDaBb" target="_blank" rel="noopener noreferrer">Discord</a>
-        <a class="nav-cta" href="https://getkey.xhub.aytk.space">Get Key</a>
       </nav>
-    </header>
 
-    <main>
-      <section class="hero">
-        <div>
-          <div class="live-pill"><span class="dot"></span>v3.4.4 Live for Anime Pixel Legend</div>
-          <h1>Precision farming for Anime Pixel Legend.</h1>
-          <p class="lead">
-            Control your exact farm order, push Story from Normal through Abyss automatically, verify Raid bosses before entering, and automate upgrades without babysitting the client.
-          </p>
-
-          <div class="loader-box">
-            <code class="loader-code" id="loaderCode">loadstring(game:HttpGet("https://raw.githubusercontent.com/R-7wX/X-HUB/main/apl.lua"))()</code>
-            <button class="copy-btn" id="copyLoader" type="button">Copy loader</button>
-          </div>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://getkey.xhub.aytk.space">Get Free Key</a>
-            <a class="btn btn-discord" href="https://discord.gg/eARPSrDaBb" target="_blank" rel="noopener noreferrer">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
-              </svg>
-              Join Discord
-            </a>
-          </div>
-        </div>
-
-        <aside class="queue-panel" aria-label="Interactive Farm Priority preview">
-          <div class="queue-head">
-            <div>
-              <div class="queue-title">Farm Priority Queue</div>
-              <div class="queue-hint">Try reordering how X-HUB picks your next task</div>
-            </div>
-            <button class="queue-reset" id="resetQueue" type="button">Reset</button>
-          </div>
-          <ol class="queue-list" id="queueList"></ol>
-        </aside>
-      </section>
-
-      <section class="section" id="features">
-        <div class="sec-head">
-          <div>
-            <h2>Built around real game mechanics</h2>
-            <p class="sec-sub">Every loop reads live server state and recovers cleanly from disconnects, wrong raid bosses, and stage locks.</p>
-          </div>
-        </div>
-
-        <div class="ledger">
-          <article class="ledger-row">
-            <h3>Auto Progress (Normal to Abyss)</h3>
-            <p>Walks through every Story stage and difficulty automatically, respecting Abyss World 2 rules (starting at stage 46) without breaking your saved stage.</p>
-          </article>
-
-          <article class="ledger-row">
-            <h3>Strict Raid Boss Guard &amp; Instant Try Again</h3>
-            <p>Verifies the live Raid boss before committing to Gear Hunt, recovers from stuck restart states, and triggers instant party retry on defeat offers.</p>
-          </article>
-
-          <article class="ledger-row">
-            <h3>Smart Food Refill Loop</h3>
-            <p>Set both your Start Refill threshold and Food Goal. Farms Ch. 1-1 Normal for fast ingredient drops and returns straight to your main priority.</p>
-          </article>
-
-          <article class="ledger-row">
-            <h3>Auto Awaken &amp; Secret/Limited Bag Fuse</h3>
-            <p>Awakens eligible units safely above your minimum Gem reserve and fuses Secret or Limited bag stacks automatically as you grind.</p>
-          </article>
-
-          <article class="ledger-row">
-            <h3>Update 3.2 Ready: Ramen 5h, Instant Crest &amp; Auction Mail</h3>
-            <p>Stacks Ramen up to 5 hours, auto-detects the Instant Crest pass for bulk rolls, claims Auction Mail automatically, and tags [DIVINE] gear drops.</p>
-          </article>
-
-          <article class="ledger-row">
-            <h3>Discord Webhook Drop Alerts</h3>
-            <p>Sends clean live alerts for Secret units, Limited pulls, and [DIVINE] gear drops directly to your private Discord webhook.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="access">
-        <div class="sec-head">
-          <div>
-            <h2>Free Portal or Instant Premium Keys</h2>
-            <p class="sec-sub">Every key binds to 1 device (HWID) on first activation. Free keys renew anytime via the Key Portal; Premium keys skip checkpoints entirely.</p>
-          </div>
-        </div>
-
-        <div class="access-grid">
-          <div class="access-col">
-            <div>
-              <h3>Free Key Portal</h3>
-              <p>Complete short verified checkpoints on Work.ink, LootLabs, or Linkvertise to mint a timed key instantly.</p>
-              <table class="tier-table">
-                <thead>
-                  <tr>
-                    <th>Duration</th>
-                    <th>Work.ink</th>
-                    <th>LootLabs</th>
-                    <th>Linkvertise</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td>12 Hours</td><td>1 step</td><td>2 steps</td><td>2 steps</td></tr>
-                  <tr><td>1 Day (24h)</td><td>2 steps</td><td>4 steps</td><td>4 steps</td></tr>
-                  <tr><td>2 Days (48h)</td><td>3 steps</td><td>5 steps</td><td>5 steps</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <a class="btn btn-primary" href="https://getkey.xhub.aytk.space">Open Key Portal</a>
-          </div>
-
-          <div class="access-col featured">
-            <div>
-              <h3>Premium Keys (No Checkpoints)</h3>
-              <p>Zero ads and zero checkpoints. Open a private ticket in #buy-key on Discord for instant key delivery.</p>
-              <table class="tier-table">
-                <thead>
-                  <tr>
-                    <th>Plan</th>
-                    <th>Duration</th>
-                    <th>Perks</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td>7 Days</td><td>168 hours</td><td>No checkpoints + HWID reset</td></tr>
-                  <tr><td>1 Month</td><td>30 days</td><td>Priority support + HWID reset</td></tr>
-                  <tr><td>Lifetime</td><td>Never expires</td><td>All updates + VIP role</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <a class="btn btn-discord" href="https://discord.gg/eARPSrDaBb" target="_blank" rel="noopener noreferrer">Open Ticket in Discord</a>
-          </div>
-        </div>
-
-        <div class="status-strip" aria-live="polite">
-          <strong>Live Service Status</strong>
-          <div class="status-items" id="statusItems">
-            <span class="status-chip"><span class="dot"></span>Script v3.4.4</span>
-            <span class="status-chip" id="st-workink"><span class="dot"></span>Work.ink</span>
-            <span class="status-chip" id="st-lootlabs"><span class="dot"></span>LootLabs</span>
-            <span class="status-chip" id="st-linkvertise"><span class="dot"></span>Linkvertise</span>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <span>X-HUB — Anime Pixel Legend</span>
-      <div class="footer-links">
-        <a href="https://getkey.xhub.aytk.space">Key Portal</a>
-        <a href="https://discord.gg/eARPSrDaBb" target="_blank" rel="noopener noreferrer">Discord</a>
-        <a href="https://github.com/R-7wX/X-HUB" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="https://discord.gg/eARPSrDaBb" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a class="btn btn-mint" href="https://getkey.xhub.aytk.space">Get Key</a>
       </div>
-    </footer>
-  </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="preview">
+      <div class="hero-top">
+        <div class="game-tag">
+          <span class="game-dot"></span>
+          Anime Pixel Legend — Updated for 3.2
+        </div>
+        <h1>The script hub built specifically for Anime Pixel Legend.</h1>
+        <p class="hero-sub">
+          Full farm priority queue, Normal-to-Abyss auto progress, strict Raid boss verification, Auto Awaken, 5h Ramen stacking, and Instant Crest rolls in one lightweight loader.
+        </p>
+
+        <div class="loader-bar">
+          <code id="loaderCode">loadstring(game:HttpGet("https://raw.githubusercontent.com/R-7wX/X-HUB/main/apl.lua"))()</code>
+          <button class="btn btn-mint" id="copyBtn" type="button">Copy</button>
+        </div>
+
+        <div class="hero-cta-row">
+          <a class="btn btn-mint" href="https://getkey.xhub.aytk.space">Get Free Key</a>
+          <a class="btn btn-discord" href="https://discord.gg/eARPSrDaBb" target="_blank" rel="noopener noreferrer">Join Discord</a>
+          <a class="btn btn-ghost" href="#keys">Buy No-Checkpoint Key</a>
+        </div>
+      </div>
+
+      <!-- Interactive X-HUB In-Game Window -->
+      <div class="hub-window" aria-label="Interactive X-HUB interface preview">
+        <div class="win-bar">
+          <div class="win-left">
+            <img src="/logo.png" alt="" />
+            <span>X-HUB — Anime Pixel Legend</span>
+          </div>
+          <span class="win-status" id="winStatus">v3.4.4 | Interactive Preview</span>
+        </div>
+
+        <div class="win-body">
+          <div class="win-sidebar" role="tablist">
+            <button class="win-tab active" data-tab="farm" type="button">Auto Farm</button>
+            <button class="win-tab" data-tab="raid" type="button">Raid &amp; Story</button>
+            <button class="win-tab" data-tab="units" type="button">Units &amp; Bags</button>
+            <button class="win-tab" data-tab="misc" type="button">Update 3.2</button>
+          </div>
+
+          <div class="win-content" id="winContent"></div>
+        </div>
+      </div>
+
+      <div class="exec-strip">
+        <span>Works on PC &amp; Mobile executors</span>
+        <div class="exec-names">
+          <span>Wave</span>
+          <span>Zenith</span>
+          <span>Swift</span>
+          <span>Velocity</span>
+          <span>Solara</span>
+          <span>Delta</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keys">
+      <h2>Get access in under a minute</h2>
+      <p class="section-lead">
+        Use the free Key Portal anytime or open a ticket in Discord for a no-checkpoint key. Every key locks to 1 HWID on first use.
+      </p>
+
+      <div class="plans">
+        <div class="plan">
+          <div>
+            <h3>Free Key Portal</h3>
+            <p class="plan-desc">Pick Work.ink, LootLabs, or Linkvertise and unlock a timed key right away.</p>
+            <div class="plan-rows">
+              <div class="plan-row"><span>12 Hours</span><span>Work.ink 1 · Loot/LV 2</span></div>
+              <div class="plan-row"><span>24 Hours (1 Day)</span><span>Work.ink 2 · Loot/LV 4</span></div>
+              <div class="plan-row"><span>48 Hours (2 Days)</span><span>Work.ink 3 · Loot/LV 5</span></div>
+            </div>
+          </div>
+          <a class="btn btn-mint" href="https://getkey.xhub.aytk.space">Open Key Portal</a>
+        </div>
+
+        <div class="plan premium">
+          <div>
+            <h3>Premium Keys</h3>
+            <p class="plan-desc">Zero ads, zero checkpoints, and fast HWID resets through #buy-key in Discord.</p>
+            <div class="plan-rows">
+              <div class="plan-row"><span>7 Days</span><span>No checkpoints</span></div>
+              <div class="plan-row"><span>1 Month (30 Days)</span><span>Priority support</span></div>
+              <div class="plan-row"><span>Lifetime</span><span>Never expires + VIP</span></div>
+            </div>
+          </div>
+          <a class="btn btn-discord" href="https://discord.gg/eARPSrDaBb" target="_blank" rel="noopener noreferrer">Buy via Discord Ticket</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="changelog">
+      <h2>Recent updates</h2>
+      <p class="section-lead">The loader always fetches the newest build automatically — just re-execute.</p>
+
+      <div class="changelog">
+        <div class="cl-row">
+          <span class="cl-ver">v3.4.4</span>
+          <div class="cl-text"><strong>In-game Get Key button</strong> — copies <code>getkey.xhub.aytk.space</code> straight to clipboard from the Key Gate.</div>
+        </div>
+        <div class="cl-row">
+          <span class="cl-ver">v3.4.1</span>
+          <div class="cl-text"><strong>Auto Progress (1 → Max)</strong> — steps Normal, Hard, Nightmare, and Abyss automatically while respecting Abyss stage 46 rules.</div>
+        </div>
+        <div class="cl-row">
+          <span class="cl-ver">v3.4.0</span>
+          <div class="cl-text"><strong>Custom Farm Priority (#1–#9)</strong> — live reorderable queue for Secret, World, Guild, Rush, Elem, Arena, Food, Gear, and Main.</div>
+        </div>
+        <div class="cl-row">
+          <span class="cl-ver">v3.3.0</span>
+          <div class="cl-text"><strong>Update 3.2 support</strong> — Stack Ramen (5h), Instant Crest bulk roll detection, Auto Claim Auction Mail, and <code>[DIVINE]</code> gear tagging.</div>
+        </div>
+        <div class="cl-row">
+          <span class="cl-ver">v3.2.4</span>
+          <div class="cl-text"><strong>Auto Awaken &amp; Bag Fuse</strong> — safe gem-reserved Auto Awaken, Secret/Limited bag fusion, and instant Raid Try Again.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div>X-HUB © 2026</div>
+
+    <div class="live-bar" aria-live="polite">
+      <span class="live-chip"><i id="dot-workink"></i>Work.ink</span>
+      <span class="live-chip"><i id="dot-lootlabs"></i>LootLabs</span>
+      <span class="live-chip"><i id="dot-linkvertise"></i>Linkvertise</span>
+    </div>
+
+    <div class="footer-links">
+      <a href="https://getkey.xhub.aytk.space">Key Portal</a>
+      <a href="https://discord.gg/eARPSrDaBb" target="_blank" rel="noopener noreferrer">Discord</a>
+      <a href="https://github.com/R-7wX/X-HUB" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
 
   <script>
-    const DEFAULT_QUEUE = [
-      { name: "Secret Raid", meta: "Auto-join active portals" },
-      { name: "World Boss", meta: "Timed spawn intercept" },
-      { name: "Guild Boss", meta: "Daily guild clears" },
-      { name: "Boss Rush", meta: "Wave push & retry" },
-      { name: "Elem Rush", meta: "Key-aware clears" },
-      { name: "Arena", meta: "Rank climb loop" },
-      { name: "Food Refill", meta: "Ch. 1-1 fast drops" },
-      { name: "Gear Hunt", meta: "Strict boss guard" },
-      { name: "Main Story", meta: "Normal to Abyss" },
-    ];
-
-    let queue = DEFAULT_QUEUE.map((x) => ({ ...x }));
-    const queueList = document.getElementById("queueList");
-
-    function renderQueue() {
-      queueList.innerHTML = "";
-      queue.forEach((item, idx) => {
-        const li = document.createElement("li");
-        li.className = "q-item";
-        li.innerHTML = `
-          <div class="q-left">
-            <span class="q-rank">#${idx + 1}</span>
-            <span class="q-name">${item.name}</span>
-            <span class="q-meta">${item.meta}</span>
-          </div>
-          <div class="q-btns">
-            <button class="q-btn" type="button" aria-label="Move up" ${idx === 0 ? "disabled" : ""}>▲</button>
-            <button class="q-btn" type="button" aria-label="Move down" ${idx === queue.length - 1 ? "disabled" : ""}>▼</button>
-          </div>
-        `;
-        const [upBtn, dnBtn] = li.querySelectorAll("button");
-        upBtn.addEventListener("click", () => {
-          [queue[idx - 1], queue[idx]] = [queue[idx], queue[idx - 1]];
-          renderQueue();
-        });
-        dnBtn.addEventListener("click", () => {
-          [queue[idx], queue[idx + 1]] = [queue[idx + 1], queue[idx]];
-          renderQueue();
-        });
-        queueList.appendChild(li);
-      });
-    }
-
-    document.getElementById("resetQueue").addEventListener("click", () => {
-      queue = DEFAULT_QUEUE.map((x) => ({ ...x }));
-      renderQueue();
-    });
-    renderQueue();
-
-    const copyBtn = document.getElementById("copyLoader");
+    // Copy loader
+    const copyBtn = document.getElementById("copyBtn");
     const loaderCode = document.getElementById("loaderCode").textContent.trim();
     copyBtn.addEventListener("click", async () => {
       await navigator.clipboard.writeText(loaderCode);
-      copyBtn.textContent = "Copied";
-      setTimeout(() => { copyBtn.textContent = "Copy loader"; }, 1800);
+      copyBtn.textContent = "Copied!";
+      setTimeout(() => { copyBtn.textContent = "Copy"; }, 1600);
     });
 
+    // Interactive X-HUB UI Preview
+    const state = {
+      tab: "farm",
+      toggles: {
+        autoFarm: true,
+        autoTryAgain: true,
+        autoProgress: true,
+        raidBossGuard: true,
+        autoFood: true,
+        autoAwaken: false,
+        secretBag: false,
+        skipMaxed: true,
+        ramen5h: true,
+        instantCrest: true,
+        auctionMail: true,
+        divineTag: true,
+      },
+      priority: [
+        "Secret Raid", "World Boss", "Guild Boss",
+        "Boss Rush", "Elem Rush", "Arena",
+        "Food Refill", "Gear Hunt", "Main Story"
+      ],
+    };
+
+    const PANES = {
+      farm: {
+        title: "Auto Farm & Priority Queue",
+        desc: "Click arrows to test how X-HUB orders every activity in-game.",
+        controls: [
+          { key: "autoFarm", label: "Master Auto Farm", sub: "Runs activities in your exact priority order" },
+          { key: "autoFood", label: "Auto Food Refill", sub: "Farms Ch. 1-1 Normal until Food Goal is met" },
+        ],
+        showPriority: true,
+      },
+      raid: {
+        title: "Raid & Story Automation",
+        desc: "Strict boss verification and automatic stage progression.",
+        controls: [
+          { key: "autoProgress", label: "Auto Progress (1 → Max)", sub: "Normal → Hard → Nightmare → Abyss (Stage 46+)" },
+          { key: "raidBossGuard", label: "Strict Raid Boss Guard", sub: "Leaves wrong bosses & recovers stuck restarts" },
+          { key: "autoTryAgain", label: "Instant Auto Try Again", sub: "Triggers party retry immediately on defeat offer" },
+          { key: "skipMaxed", label: "Skip Maxed Limited", sub: "Pity Switch skips already-maxed Limited banners" },
+        ],
+      },
+      units: {
+        title: "Units, Eggs & Bag Upgrades",
+        desc: "Hands-free progression without draining your Gem reserve.",
+        controls: [
+          { key: "autoAwaken", label: "Auto Awaken", sub: "Awakens ready units above your Min Gems threshold" },
+          { key: "secretBag", label: "Auto Fuse Secret / Limited Bag", sub: "Consumes bag stacks automatically while farming" },
+        ],
+      },
+      misc: {
+        title: "Update 3.2 Features",
+        desc: "Built for the latest Anime Pixel Legend mechanics.",
+        controls: [
+          { key: "ramen5h", label: "Stack Ramen (Up to 5h)", sub: "Maintains full Ramen buff duration automatically" },
+          { key: "instantCrest", label: "Instant Crest Bulk Roll", sub: "Auto-detects Instant Crest pass for 25x rolls" },
+          { key: "auctionMail", label: "Auto Claim Auction Mail", sub: "Collects completed auction mail automatically" },
+          { key: "divineTag", label: "[DIVINE] Gear Alerts", sub: "Tags rarity 8+ drops in UI & Discord webhooks" },
+        ],
+      },
+    };
+
+    const winContent = document.getElementById("winContent");
+
+    function renderPane() {
+      const p = PANES[state.tab];
+      let html = `
+        <div class="pane-head">
+          <div>
+            <div class="pane-title">${p.title}</div>
+            <div class="pane-desc">${p.desc}</div>
+          </div>
+        </div>
+        <div class="control-grid">
+      `;
+      for (const c of p.controls) {
+        const on = state.toggles[c.key];
+        html += `
+          <div class="ctrl">
+            <div>
+              <span class="ctrl-label">${c.label}</span>
+              <span class="ctrl-sub">${c.sub}</span>
+            </div>
+            <button class="switch ${on ? "on" : ""}" data-toggle="${c.key}" type="button" aria-pressed="${on}"></button>
+          </div>
+        `;
+      }
+      html += `</div>`;
+
+      if (p.showPriority) {
+        html += `<div class="prio-list">`;
+        state.priority.forEach((name, idx) => {
+          html += `
+            <div class="prio-chip">
+              <span><span class="prio-num">#${idx + 1}</span>${name}</span>
+              <span class="prio-arrows">
+                <button type="button" data-move="${idx}" data-dir="-1" ${idx === 0 ? "disabled" : ""}>▲</button>
+                <button type="button" data-move="${idx}" data-dir="1" ${idx === state.priority.length - 1 ? "disabled" : ""}>▼</button>
+              </span>
+            </div>
+          `;
+        });
+        html += `</div>`;
+      }
+
+      winContent.innerHTML = html;
+
+      winContent.querySelectorAll("[data-toggle]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const k = btn.dataset.toggle;
+          state.toggles[k] = !state.toggles[k];
+          renderPane();
+        });
+      });
+
+      winContent.querySelectorAll("[data-move]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.move);
+          const dir = Number(btn.dataset.dir);
+          const next = idx + dir;
+          if (next < 0 || next >= state.priority.length) return;
+          [state.priority[idx], state.priority[next]] = [state.priority[next], state.priority[idx]];
+          renderPane();
+        });
+      });
+    }
+
+    document.querySelectorAll(".win-tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".win-tab").forEach((t) => t.classList.remove("active"));
+        tab.classList.add("active");
+        state.tab = tab.dataset.tab;
+        renderPane();
+      });
+    });
+
+    renderPane();
+
+    // Live provider status from Supabase
     fetch("https://ifojcanulczmpfiubevv.supabase.co/functions/v1/xhub-key-portal/providers")
       .then((r) => r.json())
-      .then((data) => {
-        if (!data || !Array.isArray(data.providers)) return;
-        for (const p of data.providers) {
-          const el = document.getElementById("st-" + p.provider);
-          if (!el) continue;
-          const dot = el.querySelector(".dot");
-          if (dot) dot.className = p.enabled ? "dot" : "dot off";
+      .then((d) => {
+        if (!d || !Array.isArray(d.providers)) return;
+        for (const p of d.providers) {
+          const dot = document.getElementById("dot-" + p.provider);
+          if (dot) dot.className = p.enabled ? "" : "off";
         }
       })
       .catch(() => {});
