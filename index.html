@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>X-HUB</title>
-  <meta name="description" content="Roblox script hub for Anime Pixel Legend, Aniemon, Pixel Shinobi, and Anime Pixel Defense." />
+  <meta name="description" content="Roblox script hub for Anime Pixel Legend, Aniemon, and Anime Pixel Defense (Pixel Shinobi in dev)." />
   <meta name="theme-color" content="#2ee59d" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xhub.aytk.space" />
   <meta property="og:title" content="X-HUB" />
-  <meta property="og:description" content="Roblox script hub for Anime Pixel Legend, Aniemon, Pixel Shinobi, and Anime Pixel Defense." />
+  <meta property="og:description" content="Roblox script hub for Anime Pixel Legend, Aniemon, and Anime Pixel Defense." />
   <meta property="og:image" content="https://xhub.aytk.space/banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="/logo.png" />
@@ -24,7 +24,7 @@
       <a class="brand" href="/">
         <img src="/logo.png" alt="X-HUB Logo" />
         <span class="brand-name">X-HUB</span>
-        <span class="brand-ver">4 Games</span>
+        <span class="brand-ver">3 Live · 1 In Dev</span>
       </a>
 
       <nav class="nav" aria-label="Primary">
@@ -53,11 +53,11 @@
         <div class="hero-top">
           <div class="game-tag">
             <span class="game-dot"></span>
-            4 Supported Games
+            3 Live Games · 1 In Dev
           </div>
           <h1>X-HUB</h1>
           <p class="hero-sub">
-            Anime Pixel Legend · Aniemon · Pixel Shinobi · Anime Pixel Defense
+            Anime Pixel Legend · Aniemon · Anime Pixel Defense · Pixel Shinobi (In Dev)
           </p>
 
           <div class="loader-bar">
@@ -85,7 +85,7 @@
           <img src="/banner.png" alt="X-HUB artwork" loading="eager" />
           <figcaption class="hero-art-cap">
             <img src="/logo.png" alt="" />
-            <span><strong>X-HUB</strong> · APL, Aniemon, Pixel Shinobi &amp; APD</span>
+            <span><strong>X-HUB</strong> · APL, Aniemon &amp; APD (Shinobi In Dev)</span>
           </figcaption>
         </figure>
       </div>
@@ -97,15 +97,15 @@
             <img src="/logo.png" alt="" />
             <span>X-HUB</span>
           </div>
-          <span class="win-status" id="winStatus">4 Games | Live Preview</span>
+          <span class="win-status" id="winStatus">3 Live · 1 In Dev</span>
         </div>
 
         <div class="win-body">
           <div class="win-sidebar" role="tablist">
             <button class="win-tab active" data-tab="apl" type="button">Anime Pixel Legend</button>
             <button class="win-tab" data-tab="aniemon" type="button">Aniemon</button>
-            <button class="win-tab" data-tab="shinobi" type="button">Pixel Shinobi</button>
             <button class="win-tab" data-tab="apd" type="button">Anime Pixel Defense</button>
+            <button class="win-tab" data-tab="shinobi" type="button">Pixel Shinobi (In Dev)</button>
           </div>
 
           <div class="win-content" id="winContent"></div>
@@ -190,20 +190,16 @@
 
       <div class="changelog">
         <div class="cl-row">
-          <span class="cl-ver">APD</span>
-          <div class="cl-text"><strong>Anime Pixel Defense added</strong>: Heartbeat Auto Play with killzone clustering and 1-shot spawn camp, universal Auto Next Stage, Auto Next Story, and range-checked Auto Skill.</div>
-        </div>
-        <div class="cl-row">
-          <span class="cl-ver">APL v3.5.6</span>
-          <div class="cl-text"><strong>Auction gear quality %</strong>: Auction item list now shows real gear quality percentages (e.g. <code>(88%)</code>) sorted highest first.</div>
-        </div>
-        <div class="cl-row">
-          <span class="cl-ver">Shinobi</span>
-          <div class="cl-text"><strong>Pixel Shinobi added</strong>: Story Autoplay, searchable Clan / Trait / Nature auto-reroll (works in Be Born and Main Profile), Auto Dodge/QTE, Auto Claim &amp; Codes, and AFK/Boss/Raid farm.</div>
+          <span class="cl-ver">APD v1.4</span>
+          <div class="cl-text"><strong>Anime Pixel Defense</strong>: Movable Tactical HUD, standalone floating Stage Pity Tracker, Accent Themes, Discord Webhooks, Auto-Updater, and upgraded Smart Auto Play + Auto Skill.</div>
         </div>
         <div class="cl-row">
           <span class="cl-ver">Aniemon</span>
-          <div class="cl-text"><strong>Aniemon + Universal Loader</strong>: Single <code>loader.lua</code> auto-detects all supported games. Aniemon includes Battle AI, Auto Quest, Shiny/Alpha Hunter, Raids, and 100% Catch.</div>
+          <div class="cl-text"><strong>Aniemon</strong>: Added Accent Themes, upgraded Discord Webhooks, Battle AI, Auto Quest, Shiny/Alpha Hunter, Raids, and 100% Catch.</div>
+        </div>
+        <div class="cl-row">
+          <span class="cl-ver">Shinobi</span>
+          <div class="cl-text"><strong>Pixel Shinobi (In Dev)</strong>: Development paused while focusing on APL, Aniemon, and APD. Removed from loader until release.</div>
         </div>
         <div class="cl-row">
           <span class="cl-ver">APL v3.4</span>
@@ -291,13 +287,11 @@
         ],
       },
       shinobi: {
-        title: "Pixel Shinobi",
-        desc: "Story autoplay, smart rerolls, and AFK boss farming.",
+        title: "Pixel Shinobi (In Development)",
+        desc: "Development is currently paused and disabled in loader.lua until further notice.",
         controls: [
-          { key: "shiStory", label: "Story Autoplay", sub: "Plays through story stages and fights automatically" },
-          { key: "shiReroll", label: "Auto Reroll (Clan / Trait / Nature)", sub: "Searchable target dropdowns, works in Be Born and Main Profile" },
-          { key: "shiCombat", label: "Auto Dodge / QTE / Still Playing", sub: "Handles dodge timing, QTE prompts, and AFK checks" },
-          { key: "shiClaim", label: "Auto Claim, Codes & Boss Farm", sub: "Redeems codes, claims rewards, and farms bosses/raids" },
+          { key: "shiStory", label: "Story Autoplay (In Dev)", sub: "Paused — will return once development resumes" },
+          { key: "shiReroll", label: "Auto Reroll (In Dev)", sub: "Clan / Trait / Nature reroller (coming back later)" },
         ],
       },
       apd: {
