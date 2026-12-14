@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>X-HUB</title>
-  <meta name="description" content="Roblox script hub for Anime Pixel Legend, Aniemon, and Anime Pixel Defense (Pixel Shinobi in dev)." />
+  <meta name="description" content="Roblox script hub for Anime Pixel Legend, Aniemon, Anime Pixel Defense, and Pixel Ranger (Pixel Shinobi in dev)." />
   <meta name="theme-color" content="#2ee59d" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://xhub.aytk.space" />
   <meta property="og:title" content="X-HUB" />
-  <meta property="og:description" content="Roblox script hub for Anime Pixel Legend, Aniemon, and Anime Pixel Defense." />
+  <meta property="og:description" content="Roblox script hub for Anime Pixel Legend, Aniemon, Anime Pixel Defense, and Pixel Ranger." />
   <meta property="og:image" content="https://xhub.aytk.space/banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" href="/logo.png" />
@@ -24,7 +24,7 @@
       <a class="brand" href="/">
         <img src="/logo.png" alt="X-HUB Logo" />
         <span class="brand-name">X-HUB</span>
-        <span class="brand-ver">3 Live · 1 In Dev</span>
+        <span class="brand-ver">4 Live · 1 In Dev</span>
       </a>
 
       <nav class="nav" aria-label="Primary">
@@ -53,11 +53,11 @@
         <div class="hero-top">
           <div class="game-tag">
             <span class="game-dot"></span>
-            3 Live Games · 1 In Dev
+            4 Live Games · 1 In Dev
           </div>
           <h1>X-HUB</h1>
           <p class="hero-sub">
-            Anime Pixel Legend · Aniemon · Anime Pixel Defense · Pixel Shinobi (In Dev)
+            Anime Pixel Legend · Aniemon · Anime Pixel Defense · Pixel Ranger · Pixel Shinobi (In Dev)
           </p>
 
           <div class="loader-bar">
@@ -85,7 +85,7 @@
           <img src="/banner.png" alt="X-HUB artwork" loading="eager" />
           <figcaption class="hero-art-cap">
             <img src="/logo.png" alt="" />
-            <span><strong>X-HUB</strong> · APL, Aniemon &amp; APD (Shinobi In Dev)</span>
+            <span><strong>X-HUB</strong> · APL, Aniemon, APD &amp; Pixel Ranger</span>
           </figcaption>
         </figure>
       </div>
@@ -97,7 +97,7 @@
             <img src="/logo.png" alt="" />
             <span>X-HUB</span>
           </div>
-          <span class="win-status" id="winStatus">3 Live · 1 In Dev</span>
+          <span class="win-status" id="winStatus">4 Live · 1 In Dev</span>
         </div>
 
         <div class="win-body">
@@ -105,7 +105,7 @@
             <button class="win-tab active" data-tab="apl" type="button">Anime Pixel Legend</button>
             <button class="win-tab" data-tab="aniemon" type="button">Aniemon</button>
             <button class="win-tab" data-tab="apd" type="button">Anime Pixel Defense</button>
-            <button class="win-tab" data-tab="shinobi" type="button">Pixel Shinobi (In Dev)</button>
+            <button class="win-tab" data-tab="ranger" type="button">Pixel Ranger</button>
           </div>
 
           <div class="win-content" id="winContent"></div>
@@ -190,8 +190,12 @@
 
       <div class="changelog">
         <div class="cl-row">
-          <span class="cl-ver">APD v1.4</span>
-          <div class="cl-text"><strong>Anime Pixel Defense</strong>: Movable Tactical HUD, standalone floating Stage Pity Tracker, Accent Themes, Discord Webhooks, Auto-Updater, and upgraded Smart Auto Play + Auto Skill.</div>
+          <span class="cl-ver">Ranger v1.0</span>
+          <div class="cl-text"><strong>Pixel Ranger added</strong>: Battle Autoplay (Deploy, Mineral, Ultimates, Max Speed), Story/Raid/Element/World Boss/Infinity auto-farm, Auto Summon &amp; Base Upgrades, Low-FX AFK mode, Themes &amp; Webhooks.</div>
+        </div>
+        <div class="cl-row">
+          <span class="cl-ver">APD v1.6</span>
+          <div class="cl-text"><strong>Anime Pixel Defense</strong>: Compact auto-sizing Stage Pity HUD with official pixel-art item/unit icons, Movable Tactical HUD, instant Accent Themes, Auto-Save, Discord Webhooks, and upgraded Auto Play + Auto Skill.</div>
         </div>
         <div class="cl-row">
           <span class="cl-ver">Aniemon</span>
@@ -286,12 +290,14 @@
           { key: "aniCatch", label: "100% Catch & Raids", sub: "Auto-throws balls on targets and farms raid bosses" },
         ],
       },
-      shinobi: {
-        title: "Pixel Shinobi (In Development)",
-        desc: "Development is currently paused and disabled in loader.lua until further notice.",
+      ranger: {
+        title: "Pixel Ranger (v1.0.0)",
+        desc: "Battle autoplay, multi-mode farming, auto base upgrades, and AFK low-FX mode.",
         controls: [
-          { key: "shiStory", label: "Story Autoplay (In Dev)", sub: "Paused — will return once development resumes" },
-          { key: "shiReroll", label: "Auto Reroll (In Dev)", sub: "Clan / Trait / Nature reroller (coming back later)" },
+          { key: "shiStory", label: "Battle Autoplay", sub: "Auto deploys units, upgrades minerals, casts ultimates, and sets max speed" },
+          { key: "shiReroll", label: "All Modes Auto-Farm", sub: "Auto-loops Story Next/Repeat, Raids, Element Trials, World Boss & Infinity" },
+          { key: "shiCombat", label: "Auto Summon & Base Upgrades", sub: "Claims free summons, pulls x1/x10, and buys cheapest permanent base tracks" },
+          { key: "shiClaim", label: "AFK Low-FX, Themes & Webhooks", sub: "Disables heavy battle FX for AFK, instant themes, Auto-Save & Discord alerts" },
         ],
       },
       apd: {
